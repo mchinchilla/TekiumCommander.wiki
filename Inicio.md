@@ -20,8 +20,8 @@ siendo rápido con carpetas muy grandes: una carpeta con 100 000 entradas aparec
   Crear archivos zip y tar, desempaquetarlos y probar si están dañados.
 - **Trabajar en servidores remotos por SFTP**, con tus claves SSH o ssh-agent, con las mismas teclas y operaciones que
   en tu disco.
-- **Ver archivos sin salir de la aplicación** (F3): texto de cualquier tipo, imágenes, PDF, documentos de Word, libros
-  de Excel y presentaciones de PowerPoint.
+- **Ver archivos sin salir de la aplicación** (F3): texto de cualquier tipo, imágenes, PDF, documentos de Word,
+  Markdown, libros de Excel y presentaciones de PowerPoint.
 - **Abrir un archivo con su aplicación de siempre** con Enter o doble clic.
 - **Usarla en tu idioma**: incluye inglés y español, y cualquiera puede agregar otro sin recompilar la aplicación.
 

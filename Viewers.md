@@ -60,6 +60,23 @@ colors.
   not the document's.
 - Old `.doc` files and password-protected documents cannot be opened.
 
+## Markdown (.md)
+
+Markdown files shown formatted, in the same window as Word documents: headings, bold, italics, strikethrough, code,
+links, lists and task lists, quotes, GitHub alerts (`> [!NOTE]`), tables with their alignment, code blocks and
+horizontal rules.
+
+- Recognized names: `.md`, `.markdown`, `.mdown`, `.mkd`, `.mkdn`, `.mdwn`, `.mdtxt` and `.mdtext`, up to 4 MB. A
+  larger file, or an `.mdx`, opens in the text viewer.
+- Keys and zoom as for Word documents: **+**/**−** from 50 % to 300 %, **0** or **1** for 100 %.
+- **Pictures** are shown when they sit next to the document (`img/logo.png`, `../a.png`): on your disk, inside an
+  archive or on the server. Pictures from the web are never downloaded, and SVG pictures are not shown; their
+  description appears instead.
+- **Links** are shown in blue but do not open.
+- HTML in the document shows its text, without its tags.
+- Not shown: syntax highlighting, footnotes, formulas and diagrams (Mermaid).
+- To see the Markdown source, open the file in its application with Enter.
+
 ## Workbooks (.xlsx)
 
 Excel workbooks as sheets, one tab per visible sheet at the bottom of the window.

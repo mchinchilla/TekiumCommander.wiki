@@ -13,6 +13,7 @@ con ella:
 | Visor de imágenes | F3 sobre PNG, JPEG, GIF, BMP, WebP e ICO |
 | Visor de PDF | F3 sobre documentos PDF |
 | Visor de Word | F3 sobre `.docx` |
+| Visor de Markdown | F3 sobre `.md` |
 | Visor de hojas de cálculo | F3 sobre `.xlsx` |
 | Visor de presentaciones | F3 sobre `.pptx` |
 

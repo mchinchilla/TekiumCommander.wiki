@@ -18,8 +18,8 @@ with very large folders: a folder with 100,000 entries appears in about a tenth 
 - **Open archives like folders**: `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tar.bz2` and `.tar.xz`. Create zip and
   tar archives, extract them, and test them for damage.
 - **Work on remote servers over SFTP**, with your SSH keys or ssh-agent, and the same keys and operations as on your disk.
-- **View files without leaving the app** (F3): text of any kind, images, PDF, Word documents, Excel workbooks and
-  PowerPoint presentations.
+- **View files without leaving the app** (F3): text of any kind, images, PDF, Word documents, Markdown, Excel
+  workbooks and PowerPoint presentations.
 - **Open a file in its usual application** with Enter or a double click.
 - **Use it in your language**: English and Spanish are included, and anyone can add another one without rebuilding the app.
 

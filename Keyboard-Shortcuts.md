@@ -87,7 +87,7 @@ click. In a conflict, Enter skips the file.
 Every viewer closes with **Esc**, **F3** or **F10**. Where a viewer has zoom, **+** and **−** zoom in and out (with or
 without Ctrl/⌘).
 
-| Key | Text | Image | PDF | Word | Workbook | Presentation |
+| Key | Text | Image | PDF | Word, Markdown | Workbook | Presentation |
 |---|---|---|---|---|---|---|
 | ↑ ↓ | Scroll a line | Pan | Scroll | Scroll a line | Move the selected cell | Scroll |
 | ← → | Scroll sideways | Pan | Scroll sideways | — | Move the selected cell | Scroll sideways |

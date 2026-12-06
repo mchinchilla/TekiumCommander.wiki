@@ -12,6 +12,7 @@ Much of what TekiumCommander does comes from plugins that ship with it:
 | Image viewer | F3 on PNG, JPEG, GIF, BMP, WebP and ICO |
 | PDF viewer | F3 on PDF documents |
 | Word viewer | F3 on `.docx` |
+| Markdown viewer | F3 on `.md` |
 | Workbook viewer | F3 on `.xlsx` |
 | Presentation viewer | F3 on `.pptx` |
 

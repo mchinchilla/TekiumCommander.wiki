@@ -62,6 +62,23 @@ colores.
   la fuente de la aplicación, no la del documento.
 - Los `.doc` antiguos y los documentos con contraseña no se pueden abrir.
 
+## Markdown (.md)
+
+Los archivos Markdown se ven con formato, en la misma ventana que los documentos de Word: títulos, negrita, cursiva,
+tachado, código, vínculos, listas y listas de tareas, citas, alertas de GitHub (`> [!NOTE]`), tablas con su
+alineación, bloques de código y líneas horizontales.
+
+- Nombres que se reconocen: `.md`, `.markdown`, `.mdown`, `.mkd`, `.mkdn`, `.mdwn`, `.mdtxt` y `.mdtext`, hasta 4 MB.
+  Un archivo más grande, o un `.mdx`, se abre en el visor de texto.
+- Teclas y zoom como en los documentos de Word: **+**/**−** de 50 % a 300 %, **0** o **1** para 100 %.
+- **Las imágenes** se muestran si están junto al documento (`img/logo.png`, `../a.png`): en tu disco, dentro de un
+  archivo comprimido o en el servidor. Nunca se descargan imágenes de la web, y las SVG no se muestran; en su lugar
+  aparece su descripción.
+- **Los vínculos** se ven en azul, pero no se abren.
+- El HTML del documento muestra su texto, sin etiquetas.
+- No se ve: el resaltado de sintaxis, las notas al pie, las fórmulas ni los diagramas (Mermaid).
+- Para ver el Markdown fuente, abre el archivo con su aplicación con Enter.
+
 ## Libros de cálculo (.xlsx)
 
 Libros de Excel como hojas, con una pestaña por cada hoja visible en la parte de abajo de la ventana.

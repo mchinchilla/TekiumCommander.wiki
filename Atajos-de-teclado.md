@@ -89,7 +89,7 @@ desconocida: eso pide un clic. En un conflicto, Enter omite el archivo.
 Todos los visores se cierran con **Esc**, **F3** o **F10**. Donde hay zoom, **+** y **−** acercan y alejan (con o sin
 Ctrl/⌘).
 
-| Tecla | Texto | Imagen | PDF | Word | Libro de cálculo | Presentación |
+| Tecla | Texto | Imagen | PDF | Word, Markdown | Libro de cálculo | Presentación |
 |---|---|---|---|---|---|---|
 | ↑ ↓ | Desplazar una línea | Desplazar | Desplazar | Desplazar una línea | Mover la celda seleccionada | Desplazar |
 | ← → | Desplazar a los lados | Desplazar | Desplazar a los lados | — | Mover la celda seleccionada | Desplazar a los lados |
