@@ -33,7 +33,7 @@ with very large folders: a folder with 100,000 entries appears in about a tenth 
 | [File operations](File-Operations) | Copy, move, new folder, trash, permanent delete, conflicts, progress, undo |
 | [Archives](Archives) | Browsing, packing, unpacking and testing archives |
 | [Viewers](Viewers) | F3 for text, images, PDF, `.docx`, `.xlsx` and `.pptx` |
-| [Remote servers (SFTP)](Remote-Servers) | Connecting, server keys, passwords and keys |
+| [Remote servers (SFTP)](Remote-Servers) | Saved connections (Ctrl/⌘+F), `~/.ssh/config`, server keys, passwords and keys |
 | [Settings](Settings) | Window look, rows, toolbar, packing, updates, language and hidden files |
 | [Languages](Languages) | Switching language and adding a translation |
 | [Plugins](Plugins) | What plugins are and where they live |

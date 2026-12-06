@@ -8,6 +8,27 @@ create folders and delete.
 
 ## Connecting
 
+There are two ways: the **Connections** window, where you keep your servers, or typing an address in the path box.
+
+## Saved connections
+
+Press **Ctrl+F** (**⌘F** on macOS), or click **Connections** on the toolbar (the toolbar is hidden by default; see
+[Settings](Settings#toolbar)). The window has two lists and a form:
+
+- **Saved**: your own servers. Choose one to fill the form with it; double-click it, or press Enter, to connect.
+- **From ~/.ssh/config**: the hosts of your OpenSSH configuration (see [below](#sshconfig)). Double-click one to connect,
+  or choose it and **Save** to keep it in your own list.
+- **The form**: **Name**, **Server**, **Port**, **User** and **Folder** (and **Protocol**, when more than one is
+  loaded). An empty user is your user name on this computer, an empty port is 22 and an empty folder is `/`.
+
+Buttons: **Connect** opens the server in the active panel and closes the window; **Save** keeps the form under its
+name; **New** clears the form; **Delete** removes the selected saved connection; **Close**.
+
+**Passwords are never saved.** There is no field for one, and the user cannot contain `:` or `/`. Connections are
+kept in `settings.json` in your [data folder](Installation#where-your-data-is-kept), up to 256 of them.
+
+## Typing an address
+
 Click the path box of a panel, type the server's address and press Enter:
 
 ```
@@ -25,6 +46,25 @@ needed. The same addresses work as the target of a copy or move (F5, F6), so you
 
 To come back to your disk, go back in the history with Alt+← (⌥←), or type `file://` followed by the local path, for
 example `file:///Users/ana`. A path typed without `file://` while on a server is taken as a path on that server.
+
+## ~/.ssh/config
+
+The app reads your OpenSSH configuration (`~/.ssh/config`, and the files it `Include`s) the same way `ssh` does, and
+never writes to it. It is read again each time you open the Connections window, so your edits show up without
+restarting.
+
+- **Each concrete `Host` alias is offered** in the Connections window, with its `HostName`, `User` and `Port`. Patterns
+  with `*`, `?` or `!` apply to hosts but are not offered themselves.
+- **When connecting, its `IdentityFile` lines are used.** Like `ssh`, the keys named there replace the default ones
+  (`id_ed25519`, `id_ecdsa`, `id_rsa`), also for an address you type whose host matches a `Host` block.
+- **`IdentitiesOnly yes`** makes the ssh-agent offer only the keys those files name. A key that lives only in the
+  agent (1Password, Secretive) still works when its `IdentityFile` is the `.pub`.
+- **Hosts with `ProxyJump` or `ProxyCommand` are not offered**: the app cannot connect through another server yet.
+- If the file cannot be read, the window says so under its heading and connections use the defaults.
+
+Not used: `Match` blocks, `HostKeyAlias` (the key is checked for the real `HostName`) and `CertificateFile`. Typing
+`sftp://alias/` in the path box does not resolve the alias; use the Connections window for aliases. A host offered from
+the file opens at `/`, not at your home folder.
 
 ## The server's key
 
@@ -51,8 +91,8 @@ OpenSSH's files.
 The app tries, in this order, like OpenSSH:
 
 1. The keys in your **ssh-agent** (macOS and Linux, through `SSH_AUTH_SOCK`). The private keys never leave the agent.
-2. Your key files `~/.ssh/id_ed25519`, `~/.ssh/id_ecdsa` and `~/.ssh/id_rsa`. If a key has a passphrase, it is asked
-   once.
+2. Your key files `~/.ssh/id_ed25519`, `~/.ssh/id_ecdsa` and `~/.ssh/id_rsa`, or the `IdentityFile` keys
+   [`~/.ssh/config`](#sshconfig) names for that host. If a key has a passphrase, it is asked once.
 3. A **password**, asked in a **Sign in** dialog. A wrong password is asked again, up to three times.
 
 Passwords and passphrases are kept only in memory, until you close the app, so a reconnection does not ask again. They
@@ -73,7 +113,7 @@ are never written to disk.
 
 ## Not supported yet
 
-- `~/.ssh/config`: host aliases and the users, ports or keys set there are not used. Type the full address.
+- Connecting through another server (`ProxyJump`, `ProxyCommand`) and `Match` blocks in `~/.ssh/config`.
 - One-time codes and other server questions beyond the password (two-factor sign-in).
 - On Windows, the OpenSSH agent's named pipe. The agent is used only if `SSH_AUTH_SOCK` points to a Unix socket; key
   files and passwords work as usual.

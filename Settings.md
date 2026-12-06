@@ -36,7 +36,7 @@ The toolbar is **hidden by default**. Turn it on here, or right-click the strip 
 
 | Group | Buttons |
 |---|---|
-| Navigation | **Back**, **Forward**, **Up**, **Refresh** |
+| Navigation | **Back**, **Forward**, **Up**, **Refresh**, **Connections** |
 | Operations | **Copy**, **Move**, **New folder**, **Delete** |
 | Archives | **Pack**, **Unpack**, **Test** |
 | Undo | **Undo** (greyed out when there is nothing to undo) |

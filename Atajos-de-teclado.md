@@ -70,6 +70,7 @@ Algunos escritorios de Linux se quedan con Alt+teclas de función. Si no llegan 
 
 | Tecla | Acción |
 |---|---|
+| Ctrl+F (⌘F en macOS) | Abrir [Conexiones](Servidores-remotos#conexiones-guardadas): servidores guardados y los hosts de `~/.ssh/config` |
 | Ctrl+, (⌘, en macOS) | Abrir Configuración |
 | F10 | Salir (en macOS también ⌘Q) |
 

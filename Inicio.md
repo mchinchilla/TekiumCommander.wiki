@@ -35,7 +35,7 @@ siendo rápido con carpetas muy grandes: una carpeta con 100 000 entradas aparec
 | [Operaciones con archivos](Operaciones-con-archivos) | Copiar, mover, carpeta nueva, papelera, borrado definitivo, conflictos, progreso, deshacer |
 | [Archivos comprimidos](Archivos-comprimidos) | Recorrer, empaquetar, desempaquetar y probar archivos comprimidos |
 | [Visores](Visores) | F3 para texto, imágenes, PDF, `.docx`, `.xlsx` y `.pptx` |
-| [Servidores remotos (SFTP)](Servidores-remotos) | Conectarse, claves de servidor, contraseñas y claves |
+| [Servidores remotos (SFTP)](Servidores-remotos) | Conexiones guardadas (Ctrl/⌘+F), `~/.ssh/config`, claves de servidor, contraseñas y claves |
 | [Configuración](Configuracion) | Aspecto de la ventana, filas, barra de herramientas, empaquetar, actualizaciones, idioma y archivos ocultos |
 | [Idiomas](Idiomas) | Cambiar de idioma y agregar una traducción |
 | [Plugins y módulos](Plugins-y-modulos) | Qué son los plugins y dónde viven |

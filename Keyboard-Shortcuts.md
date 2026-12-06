@@ -68,6 +68,7 @@ Some Linux desktops keep Alt+function keys for themselves. If these do not reach
 
 | Key | Action |
 |---|---|
+| Ctrl+F (⌘F on macOS) | Open [Connections](Remote-Servers#saved-connections): saved servers and the hosts of `~/.ssh/config` |
 | Ctrl+, (⌘, on macOS) | Open Settings |
 | F10 | Quit (⌘Q also quits on macOS) |
 

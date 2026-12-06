@@ -8,6 +8,29 @@ copiar y mover en los dos sentidos, crear carpetas y borrar.
 
 ## Conectarse
 
+Hay dos formas: la ventana **Conexiones**, donde guardas tus servidores, o escribir una dirección en la barra de ruta.
+
+## Conexiones guardadas
+
+Pulsa **Ctrl+F** (**⌘F** en macOS), o haz clic en **Conexiones** en la barra de herramientas (la barra está oculta por
+defecto; ver [Configuración](Configuracion#barra-de-herramientas)). La ventana tiene dos listas y un formulario:
+
+- **Guardadas**: tus propios servidores. Elige uno para llenar el formulario con él; haz doble clic, o pulsa Enter,
+  para conectarte.
+- **De ~/.ssh/config**: los hosts de tu configuración de OpenSSH (ver [más abajo](#sshconfig)). Doble clic para
+  conectarte, o elígelo y **Guardar** para tenerlo en tu propia lista.
+- **El formulario**: **Nombre**, **Servidor**, **Puerto**, **Usuario** y **Carpeta** (y **Protocolo**, si hay más de
+  uno cargado). Usuario vacío es tu nombre de usuario en esta computadora, puerto vacío es el 22 y carpeta vacía es
+  `/`.
+
+Botones: **Conectar** abre el servidor en el panel activo y cierra la ventana; **Guardar** guarda el formulario con su
+nombre; **Nueva** limpia el formulario; **Eliminar** quita la conexión guardada seleccionada; **Cerrar**.
+
+**Las contraseñas nunca se guardan.** No hay campo para ellas, y el usuario no puede tener `:` ni `/`. Las conexiones
+se guardan en `settings.json`, en tu [carpeta de datos](Instalacion#carpeta-de-datos), hasta 256.
+
+## Escribir una dirección
+
 Haz clic en la barra de ruta de un panel, escribe la dirección del servidor y pulsa Enter:
 
 ```
@@ -27,6 +50,26 @@ copiar directo a un servidor.
 Para volver a tu disco, retrocede en el historial con Alt+← (⌥←), o escribe `file://` seguido de la ruta local, por
 ejemplo `file:///Users/ana`. Una ruta escrita sin `file://` mientras estás en un servidor se toma como una ruta de ese
 servidor.
+
+## ~/.ssh/config
+
+La aplicación lee tu configuración de OpenSSH (`~/.ssh/config` y los archivos que incluye con `Include`) igual que
+`ssh`, y nunca la escribe. Se vuelve a leer cada vez que abres la ventana Conexiones, así que tus cambios aparecen sin
+reiniciar.
+
+- **Cada alias concreto de `Host` se ofrece** en la ventana Conexiones, con su `HostName`, `User` y `Port`. Los
+  patrones con `*`, `?` o `!` aplican a los hosts, pero no se ofrecen.
+- **Al conectar se usan sus líneas `IdentityFile`.** Como en `ssh`, esas claves reemplazan a las de siempre
+  (`id_ed25519`, `id_ecdsa`, `id_rsa`), también para una dirección escrita cuyo servidor coincide con un bloque `Host`.
+- **`IdentitiesOnly yes`** hace que el ssh-agent ofrezca solo las claves que nombran esos archivos. Una clave que vive
+  solo en el agente (1Password, Secretive) sigue funcionando si su `IdentityFile` es el `.pub`.
+- **Los hosts con `ProxyJump` o `ProxyCommand` no se ofrecen**: la aplicación todavía no sabe conectarse a través de
+  otro servidor.
+- Si el archivo no se puede leer, la ventana lo dice bajo su encabezado y las conexiones usan los valores de siempre.
+
+No se usan: los bloques `Match`, `HostKeyAlias` (la clave se comprueba con el `HostName` real) ni `CertificateFile`.
+Escribir `sftp://alias/` en la barra de ruta no resuelve el alias; los alias se usan desde la ventana Conexiones. Un
+host del archivo se abre en `/`, no en tu carpeta personal.
 
 ## La clave del servidor
 
@@ -54,8 +97,8 @@ La aplicación prueba, en este orden, como OpenSSH:
 
 1. Las claves de tu **ssh-agent** (macOS y Linux, a través de `SSH_AUTH_SOCK`). Las claves privadas nunca salen del
    agente.
-2. Tus archivos de clave `~/.ssh/id_ed25519`, `~/.ssh/id_ecdsa` y `~/.ssh/id_rsa`. Si una clave tiene frase de paso,
-   se pide una vez.
+2. Tus archivos de clave `~/.ssh/id_ed25519`, `~/.ssh/id_ecdsa` y `~/.ssh/id_rsa`, o las claves `IdentityFile` que
+   [`~/.ssh/config`](#sshconfig) nombra para ese servidor. Si una clave tiene frase de paso, se pide una vez.
 3. Una **contraseña**, en el diálogo **Iniciar sesión**. Una contraseña equivocada se vuelve a pedir, hasta tres veces.
 
 Las contraseñas y frases de paso se guardan solo en memoria, hasta que cierras la aplicación, así que reconectar no
@@ -77,8 +120,7 @@ vuelve a preguntar. Nunca se escriben en el disco.
 
 ## Todavía no disponible
 
-- `~/.ssh/config`: no se usan los alias de servidor ni los usuarios, puertos o claves que define. Escribe la dirección
-  completa.
+- Conectarse a través de otro servidor (`ProxyJump`, `ProxyCommand`) y los bloques `Match` de `~/.ssh/config`.
 - Códigos de un solo uso y otras preguntas del servidor además de la contraseña (inicio de sesión en dos pasos).
 - En Windows, la tubería con nombre del agente de OpenSSH. El agente solo se usa si `SSH_AUTH_SOCK` apunta a un socket
   Unix; los archivos de clave y las contraseñas funcionan como siempre.
