@@ -39,7 +39,7 @@ F7 pide el **Nombre de la carpeta nueva:** y la crea en el panel activo. El curs
 
 ## Renombrar
 
-Mayús+F6, como en Total Commander, o F2, como en el Explorador de Windows y los gestores de archivos de Linux, renombra la entrada del cursor, archivo o carpeta, en su misma carpeta. Las marcas
+Mayús+F6, como en Total Commander, o F2, como en el Explorador de Windows y los gestores de archivos de Linux, renombra la entrada del cursor, archivo o carpeta, en su misma carpeta. También lo hace el botón **Renombrar** de la barra de herramientas. Las marcas
 no cuentan y se conservan; sobre `..` no pasa nada.
 
 - El diálogo muestra el nombre actual con solo la parte antes de la extensión seleccionada: en `notas.txt`, `notas`.

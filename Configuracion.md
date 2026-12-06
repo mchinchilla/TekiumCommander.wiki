@@ -39,7 +39,7 @@ ventana y elige **Mostrar la barra de herramientas** (el mismo menú tiene **Ocu
 | Grupo | Botones |
 |---|---|
 | Navegación | **Atrás**, **Adelante**, **Subir**, **Recargar**, **Conexiones** |
-| Operaciones | **Copiar**, **Mover**, **Nueva carpeta**, **Eliminar** |
+| Operaciones | **Copiar**, **Mover**, **Renombrar**, **Nueva carpeta**, **Eliminar** |
 | Archivos comprimidos | **Empaquetar**, **Desempaquetar**, **Probar** |
 | Deshacer | **Deshacer** (gris cuando no hay nada que deshacer) |
 
