@@ -10,6 +10,7 @@ press does nothing by itself.
 |---|---|
 | F5 | Copy |
 | F6 | Move |
+| Shift+F6 | Rename the entry under the cursor |
 | F7 | New folder |
 | F8 | Move to the trash |
 | Shift+F8 | Delete permanently |
@@ -34,6 +35,24 @@ Symbolic links inside a copied folder are skipped for now and listed in the repo
 ## New folder
 
 F7 asks for the **Name of the new folder** and creates it in the active panel. The cursor lands on it.
+
+## Rename
+
+Shift+F6, as in Total Commander, renames the entry under the cursor, a file or a folder, in its folder. Marks are not
+used and stay as they are; on `..` nothing happens.
+
+- The dialog shows the current name with only the part before the extension selected: in `notes.txt`, `notes`. What
+  you type replaces it and `.txt` stays. A folder's name is selected whole.
+- **Enter** renames; with the name unchanged it does nothing. Changing only the case (`readme.md` → `README.md`) is a
+  rename too.
+- A name that cannot be used (empty, with `/`, or on Windows ending in a dot or a space) is asked again, with the
+  reason below the box.
+- **A name already taken is refused**, never overwritten, and the report says so.
+- The cursor stays on the renamed entry, and if the other panel was inside a renamed folder, it follows it.
+- Ctrl+Z (⌘Z) gives the old name back.
+
+Renaming works on your disk and on servers, not inside archives. On USB drives formatted FAT or exFAT, changing only
+the case is refused with "Something else already has that name."; rename through another name.
 
 ## Delete: trash or permanent
 
@@ -92,7 +111,7 @@ toolbar's **Undo** button is greyed out when there is nothing to undo.
 Undo:
 
 - deletes the copies it made (only if they have not changed since),
-- moves moved entries back,
+- moves moved entries back and gives renamed ones their old name,
 - removes the folders it created if they are still empty,
 - brings entries back from the trash.
 

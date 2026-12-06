@@ -10,6 +10,7 @@ una tecla pulsada por error no hace nada por sí sola.
 |---|---|
 | F5 | Copiar |
 | F6 | Mover |
+| Mayús+F6 | Renombrar la entrada del cursor |
 | F7 | Carpeta nueva |
 | F8 | Enviar a la papelera |
 | Mayús+F8 | Borrar definitivamente |
@@ -35,6 +36,24 @@ Los enlaces simbólicos dentro de una carpeta copiada se omiten por ahora y apar
 ## Carpeta nueva
 
 F7 pide el **Nombre de la carpeta nueva:** y la crea en el panel activo. El cursor queda sobre ella.
+
+## Renombrar
+
+Mayús+F6, como en Total Commander, renombra la entrada del cursor, archivo o carpeta, en su misma carpeta. Las marcas
+no cuentan y se conservan; sobre `..` no pasa nada.
+
+- El diálogo muestra el nombre actual con solo la parte antes de la extensión seleccionada: en `notas.txt`, `notas`.
+  Lo que escribes la reemplaza y `.txt` se queda. El nombre de una carpeta se selecciona entero.
+- **Enter** renombra; con el nombre sin cambios no hace nada. Cambiar solo mayúsculas (`leeme.md` → `LEEME.md`)
+  también es renombrar.
+- Un nombre que no se puede usar (vacío, con `/`, o en Windows terminado en punto o espacio) se vuelve a preguntar,
+  con el motivo bajo el campo.
+- **Un nombre que ya existe se rechaza**, nunca se sobrescribe, y el informe lo dice.
+- El cursor queda sobre la entrada renombrada, y si el otro panel estaba dentro de una carpeta renombrada, la sigue.
+- Ctrl+Z (⌘Z) le devuelve el nombre anterior.
+
+Se puede renombrar en tu disco y en servidores, no dentro de archivos comprimidos. En memorias USB con formato FAT o
+exFAT, cambiar solo mayúsculas se rechaza con "Otra cosa ya tiene ese nombre."; renombra pasando por otro nombre.
 
 ## Borrar: papelera o definitivo
 
@@ -94,7 +113,7 @@ atrás. El botón **Deshacer** de la barra de herramientas se ve gris cuando no 
 Deshacer:
 
 - borra las copias que hizo (solo si no cambiaron desde entonces),
-- devuelve a su lugar lo que se movió,
+- devuelve a su lugar lo que se movió y su nombre anterior a lo que se renombró,
 - quita las carpetas que creó si siguen vacías,
 - recupera de la papelera lo que se envió ahí.
 

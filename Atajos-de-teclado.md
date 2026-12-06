@@ -48,6 +48,7 @@ cualquier parte de la ventana principal.
 | F3 | Ver el archivo del cursor |
 | F5 | Copiar al otro panel |
 | F6 | Mover al otro panel |
+| Mayús+F6 | [Renombrar](Operaciones-con-archivos#renombrar) la entrada del cursor |
 | F7 | Carpeta nueva |
 | F8 | Enviar a la papelera |
 | Mayús+F8 | Borrar definitivamente |
