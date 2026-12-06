@@ -47,7 +47,7 @@ by accident. Tab, Ctrl+Tab, the Settings shortcut and F10 work everywhere in the
 | F3 | View the file under the cursor |
 | F5 | Copy to the other panel |
 | F6 | Move to the other panel |
-| Shift+F6 | [Rename](File-Operations#rename) the entry under the cursor |
+| Shift+F6 or F2 | [Rename](File-Operations#rename) the entry under the cursor |
 | F7 | New folder |
 | F8 | Move to the trash |
 | Shift+F8 | Delete permanently |

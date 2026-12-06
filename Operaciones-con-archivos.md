@@ -10,7 +10,7 @@ una tecla pulsada por error no hace nada por sí sola.
 |---|---|
 | F5 | Copiar |
 | F6 | Mover |
-| Mayús+F6 | Renombrar la entrada del cursor |
+| Mayús+F6 o F2 | Renombrar la entrada del cursor |
 | F7 | Carpeta nueva |
 | F8 | Enviar a la papelera |
 | Mayús+F8 | Borrar definitivamente |
@@ -39,7 +39,7 @@ F7 pide el **Nombre de la carpeta nueva:** y la crea en el panel activo. El curs
 
 ## Renombrar
 
-Mayús+F6, como en Total Commander, renombra la entrada del cursor, archivo o carpeta, en su misma carpeta. Las marcas
+Mayús+F6, como en Total Commander, o F2, como en el Explorador de Windows y los gestores de archivos de Linux, renombra la entrada del cursor, archivo o carpeta, en su misma carpeta. Las marcas
 no cuentan y se conservan; sobre `..` no pasa nada.
 
 - El diálogo muestra el nombre actual con solo la parte antes de la extensión seleccionada: en `notas.txt`, `notas`.

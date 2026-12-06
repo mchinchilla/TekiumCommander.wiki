@@ -10,7 +10,7 @@ press does nothing by itself.
 |---|---|
 | F5 | Copy |
 | F6 | Move |
-| Shift+F6 | Rename the entry under the cursor |
+| Shift+F6 or F2 | Rename the entry under the cursor |
 | F7 | New folder |
 | F8 | Move to the trash |
 | Shift+F8 | Delete permanently |
@@ -38,7 +38,7 @@ F7 asks for the **Name of the new folder** and creates it in the active panel. T
 
 ## Rename
 
-Shift+F6, as in Total Commander, renames the entry under the cursor, a file or a folder, in its folder. Marks are not
+Shift+F6, as in Total Commander, or F2, as in Windows Explorer and Linux file managers, renames the entry under the cursor, a file or a folder, in its folder. Marks are not
 used and stay as they are; on `..` nothing happens.
 
 - The dialog shows the current name with only the part before the extension selected: in `notes.txt`, `notes`. What
