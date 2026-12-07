@@ -44,8 +44,14 @@ dentro del panel (ver [Archivos comprimidos](Archivos-comprimidos)). Los archivo
 un servidor SFTP todavía no se pueden abrir así: míralos con F3 o cópialos antes a tu disco. Si el sistema no tiene una
 aplicación para un archivo, un aviso lo dice.
 
-**Los paneles no se actualizan solos** cuando otro programa cambia una carpeta. Después de una operación de
-TekiumCommander los dos paneles se vuelven a leer; para cambios hechos en otro lado, pulsa Ctrl+R (⌘R).
+**Los paneles siguen los cambios solos.** Cuando otro programa (una terminal, el Finder, una descarga) agrega, borra o
+cambia archivos en una carpeta de tu disco, el panel que la muestra se actualiza en una fracción de segundo. El cursor,
+las marcas y el lugar donde desplazaste la lista no se mueven. Si se borra la carpeta misma, el panel sube a la más
+cercana que siga existiendo. Mientras TekiumCommander hace una operación o te pregunta algo, los paneles esperan y se
+ponen al día al terminar.
+
+Dentro de archivos comprimidos, en servidores SFTP y en algunas unidades de red nada le avisa al panel: pulsa Ctrl+R
+(⌘R) para volver a leer la carpeta.
 
 ## Ordenar
 

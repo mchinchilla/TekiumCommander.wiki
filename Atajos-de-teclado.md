@@ -20,7 +20,7 @@ cualquier parte de la ventana principal.
 | Retroceso | Subir una carpeta (mientras escribes un nombre: borrar el último carácter) |
 | Alt+← / Alt+→ | Atrás / adelante en el historial del panel |
 | Tab / Mayús+Tab | Pasar al otro panel |
-| Ctrl+R | Volver a leer la carpeta |
+| Ctrl+R | Volver a leer la carpeta (las del disco local se actualizan solas) |
 | *Escribir letras* | Saltar al primer nombre que empieza por ellas |
 | Esc | Terminar la búsqueda por nombre |
 

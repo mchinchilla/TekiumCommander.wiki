@@ -42,8 +42,13 @@ system uses for it, the same as in Finder or Explorer. Archives are the exceptio
 [Archives](Archives)). Files inside an archive or on an SFTP server cannot be opened this way yet; use F3 to view them,
 or copy them to your disk first. If the system has no application for a file, a message tells you.
 
-**Panels do not refresh by themselves** when another program changes a folder. After an operation in TekiumCommander
-both panels are read again; for changes made elsewhere, press Ctrl+R (⌘R).
+**Panels follow changes by themselves.** When another program (a terminal, Finder, a download) adds, deletes or changes
+files in a folder on your disk, the panel showing it updates within a fraction of a second. The cursor, the marks and
+where you have scrolled stay put. If the folder itself is deleted, the panel moves up to the nearest folder that still
+exists. While TekiumCommander runs an operation or asks you something, panels wait, and catch up when it ends.
+
+Inside archives, on SFTP servers and on some network drives nothing tells the panel about changes: press Ctrl+R (⌘R)
+to read the folder again.
 
 ## Sorting
 

@@ -19,7 +19,7 @@ by accident. Tab, Ctrl+Tab, the Settings shortcut and F10 work everywhere in the
 | Backspace | Go up one folder (while typing a name: delete the last character) |
 | Alt+← / Alt+→ | Back / forward in the panel's history |
 | Tab / Shift+Tab | Switch to the other panel |
-| Ctrl+R | Read the folder again |
+| Ctrl+R | Read the folder again (local folders update by themselves) |
 | *Type letters* | Jump to the first name starting with them |
 | Esc | Stop finding by name |
 

@@ -39,7 +39,9 @@ are not affected. Press Esc to stop a search.
 ## Files and folders
 
 **A file I created in another program does not appear.**
-Panels do not watch folders for changes. Press Ctrl+R (⌘R) to read the folder again.
+On your disk it appears by itself within a fraction of a second; while an operation runs or a question is open, it
+appears when they end. Inside an archive, on an SFTP server or on a network drive nothing tells the panel: press
+Ctrl+R (⌘R) to read the folder again.
 
 **F8 on Windows asks to delete permanently.**
 The Windows Recycle Bin is not supported yet, so the app offers permanent deletion instead and asks for confirmation.

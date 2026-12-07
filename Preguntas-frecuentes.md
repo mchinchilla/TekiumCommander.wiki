@@ -41,7 +41,9 @@ Alt o teclas de función no se ven afectados. Pulsa Esc para terminar una búsqu
 ## Archivos y carpetas
 
 **No aparece un archivo que creé en otro programa.**
-Los paneles no vigilan los cambios en las carpetas. Pulsa Ctrl+R (⌘R) para volver a leer la carpeta.
+En tu disco aparece solo en una fracción de segundo; mientras corre una operación o hay una pregunta abierta, aparece
+cuando terminan. Dentro de un archivo comprimido, en un servidor SFTP o en una unidad de red nada le avisa al panel:
+pulsa Ctrl+R (⌘R) para volver a leer la carpeta.
 
 **En Windows, F8 pregunta si borrar definitivamente.**
 La Papelera de reciclaje de Windows todavía no se usa, así que la aplicación ofrece el borrado definitivo y pide
